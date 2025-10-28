@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+input:focus-visible {
+  outline: 0;
+}
+body {
+  background-color: #7780e4;
+}
+.main {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+main {
+  background: #636ccb;
+  min-width: 340px;
+  max-width: 400px;
+  box-shadow: 0 4px 10px rgb(0 0 0 / 50%);
+}
+
+.box {
+  padding: 10px;
+  border-radius: 0px 0px 15px 15px;
+}
+h2 {
+  padding: 10px 0 10px 10px;
+  color: white;
+  border-radius: 15px 15px 0px 0px;
+  box-shadow: 0px 0.5px 3px rgba(31, 31, 31, 0.682);
+}
+
+#pass-box {
+  width: 100%;
+  display: block;
+  background-color: white;
+  font-size: 30px;
+  padding: 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+  overflow-x: auto; /* allow horizontal scroll */
+  overflow-y: hidden;
+  scrollbar-width: thin;
+scrollbar-color: #636ccb65 transparent
+}
+
+.row {
+  width: 100%;
+  display: flex;
+  margin-top: 10px;
+  justify-content: space-between;
+  color: #f8f7ff;
+  font-size: 20px;
+}
+
+label {
+  user-select: none;
+}
+
+#btn {
+  width: 100%;
+  font-size: 20px;
+  outline: 0;
+  border: 0;
+  padding: 10px;
+  background-color: #7780e4;
+  color: #f8f7ff;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+#btn:hover {
+  transition: 0.5s;
+  background-color: #585faa;
+}
